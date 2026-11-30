@@ -2,6 +2,10 @@
 
 > **Detect the Cause. Prevent the Repeat.**
 
+- **GitHub Repository**: https://github.com/sableshweta830-debug/GrievanceIQ-AI
+- **Local Web App URL**: `http://localhost:5173`
+- **Local API Docs (Swagger)**: `http://127.0.0.1:8000/docs`
+
 An AI-powered grievance root-cause intelligence and repeat-complaint prevention platform built with **React + Vite + Tailwind CSS + Recharts** and **FastAPI + SQLite + Scikit-learn**.
 
 ## Features
