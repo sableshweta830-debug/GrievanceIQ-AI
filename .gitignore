@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local SQLite database & uploads
+backend/*.db
+backend/uploads/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log
