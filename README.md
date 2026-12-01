@@ -1,8 +1,23 @@
 # GrievanceIQ AI
 
+AI-Powered Grievance Root-Cause Intelligence and Repeat-Complaint Prevention System.
+
+**Live Website:** [Open GrievanceIQ AI](https://grievanceiq-ai.loca.lt)
+
+**GitHub Repository:**
+https://github.com/sableshweta830-debug/GrievanceIQ-AI
+
+## Project Features
+- Smart Grievance Registration
+- AI-Based Complaint Classification
+- Repeat Complaint Detection
+- Root-Cause Intelligence
+- AI-Powered Preventive Recommendations
+- Interactive Analytics Dashboard
+- Complaint Tracking
+
 > **Detect the Cause. Prevent the Repeat.**
 
-- **GitHub Repository**: https://github.com/sableshweta830-debug/GrievanceIQ-AI
 - **Local Web App URL**: `http://localhost:5173`
 - **Local API Docs (Swagger)**: `http://127.0.0.1:8000/docs`
 
