@@ -103,12 +103,12 @@ export default function ImpactMonitoringPage({ categories, departments, refreshK
 
       {/* Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             Observed Weekly Complaint & Repeat Trend
           </h3>
           <p className="text-xs text-slate-500 mb-4">Total, repeated, and resolved complaints over weekly windows</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={data.trend}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />
@@ -124,12 +124,12 @@ export default function ImpactMonitoringPage({ categories, departments, refreshK
           </div>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             Department Response Time (Hours)
           </h3>
           <p className="text-xs text-slate-500 mb-4">Average observed turnaround time across departments</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.department_response_times} layout="vertical" margin={{ left: 15 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />
@@ -153,7 +153,7 @@ export default function ImpactMonitoringPage({ categories, departments, refreshK
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <form
           onSubmit={handleSaveAssessment}
-          className="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3"
+          className="min-w-0 lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3"
         >
           <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <MessageSquarePlus className="w-4 h-4 text-indigo-600" /> Record Administrator Assessment
@@ -201,7 +201,7 @@ export default function ImpactMonitoringPage({ categories, departments, refreshK
           </button>
         </form>
 
-        <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3">
+        <div className="min-w-0 lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white">Recorded Impact Assessments</h3>
           {data.assessments.length === 0 ? (
             <p className="text-xs text-slate-500">No assessments recorded yet.</p>

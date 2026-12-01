@@ -6,7 +6,7 @@ export default function Toast({ toast, onClose }) {
   const isError = toast.type === 'error';
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 max-w-md animate-in fade-in slide-in-from-bottom-4">
+    <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:bottom-5 sm:right-5 z-50 sm:max-w-md transition-opacity duration-200">
       <div
         className={`flex items-start gap-3 px-4 py-3 rounded-xl shadow-lg border ${
           isError

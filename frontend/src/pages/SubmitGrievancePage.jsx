@@ -120,7 +120,7 @@ export default function SubmitGrievancePage({ categories, departments, onSubmitt
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       {/* Form */}
-      <div className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+      <div className="min-w-0 lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
           <div>
             <h2 className="text-base font-bold text-slate-900 dark:text-white">Grievance Registration Form</h2>
@@ -276,7 +276,7 @@ export default function SubmitGrievancePage({ categories, departments, onSubmitt
       </div>
 
       {/* Live AI Output Panel */}
-      <div className="lg:col-span-5 space-y-4">
+      <div className="min-w-0 lg:col-span-5 space-y-4">
         {result ? (
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-emerald-200 dark:border-emerald-900 p-6 shadow-sm space-y-4">
             <div className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400 font-bold text-sm">

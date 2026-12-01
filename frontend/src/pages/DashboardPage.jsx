@@ -127,12 +127,12 @@ export default function DashboardPage({ onNavigate, refreshKey }) {
       {/* Charts Row 1 */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* 1. Complaints Over Time */}
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             1. Complaints Over Time
           </h3>
           <p className="text-xs text-slate-500 mb-4">Total vs repeated complaints by date</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={charts.complaints_over_time}>
                 <defs>
@@ -154,12 +154,12 @@ export default function DashboardPage({ onNavigate, refreshKey }) {
         </div>
 
         {/* 2. Department-wise Complaints */}
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             2. Department-Wise Complaints
           </h3>
           <p className="text-xs text-slate-500 mb-4">Pending vs resolved workload per department</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={charts.department_wise.slice(0, 6)} layout="vertical" margin={{ left: 20 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />
@@ -184,12 +184,12 @@ export default function DashboardPage({ onNavigate, refreshKey }) {
       {/* Charts Row 2 */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* 3. Category Distribution */}
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             3. Category Distribution
           </h3>
           <p className="text-xs text-slate-500 mb-4">Share of complaints across domains</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
                 <Pie
@@ -214,12 +214,12 @@ export default function DashboardPage({ onNavigate, refreshKey }) {
         </div>
 
         {/* 4. Repeat Complaint Analysis */}
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             4. Repeat Complaint Analysis
           </h3>
           <p className="text-xs text-slate-500 mb-4">Repeated vs unique issues by category</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={charts.repeat_analysis.slice(0, 6)}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />
@@ -235,12 +235,12 @@ export default function DashboardPage({ onNavigate, refreshKey }) {
         </div>
 
         {/* 5. Root-Cause Distribution */}
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">
             5. Root-Cause Distribution
           </h3>
           <p className="text-xs text-slate-500 mb-4">Top clustered grievance patterns</p>
-          <div className="h-64">
+          <div className="h-64 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={charts.root_cause_distribution.slice(0, 5)} layout="vertical" margin={{ left: 10 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />

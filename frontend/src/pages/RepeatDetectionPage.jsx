@@ -48,7 +48,7 @@ export default function RepeatDetectionPage({ categories, onSelectComplaint, ref
               Adjust similarity threshold to inspect how complaints cluster across text, category, department, and location.
             </p>
           </div>
-          <div className="flex items-center gap-3 bg-slate-50 dark:bg-slate-800/70 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700">
+          <div className="flex items-center gap-3 w-full sm:w-auto bg-slate-50 dark:bg-slate-800/70 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700">
             <SlidersHorizontal className="w-4 h-4 text-indigo-600" />
             <span className="text-xs font-semibold">Threshold: {Math.round(threshold * 100)}%</span>
             <input
@@ -153,10 +153,10 @@ export default function RepeatDetectionPage({ categories, onSelectComplaint, ref
             {data?.flagged_complaints?.map(({ complaint, similar_count, max_similarity, top_matches }) => (
               <div
                 key={complaint.id}
-                className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3"
+                className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3"
               >
                 <div className="flex items-start justify-between gap-3">
-                  <div>
+                  <div className="min-w-0">
                     <div className="flex items-center gap-2 text-xs">
                       <span className="font-mono font-bold text-indigo-600 dark:text-indigo-400">{complaint.id}</span>
                       <span className="px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-semibold inline-flex items-center gap-1">

@@ -72,10 +72,10 @@ export default function RootCausePage({ onSelectComplaint, refreshKey, onToast, 
 
       {/* Location & Department Pattern Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">Location-Wise Hotspot Patterns</h3>
           <p className="text-xs text-slate-500 mb-4">Locations with highest grievance concentration</p>
-          <div className="h-56">
+          <div className="h-56 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.location_patterns}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />
@@ -88,10 +88,10 @@ export default function RootCausePage({ onSelectComplaint, refreshKey, onToast, 
           </div>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <div className="min-w-0 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-1">Recurring Pattern Cluster Sizes</h3>
           <p className="text-xs text-slate-500 mb-4">Number of related complaints per identified issue pattern</p>
-          <div className="h-56">
+          <div className="h-56 w-full min-w-0 overflow-hidden">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.reports.slice(0, 6)} layout="vertical" margin={{ left: 10 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" opacity={0.4} />

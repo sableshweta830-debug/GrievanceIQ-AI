@@ -77,7 +77,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen w-full flex overflow-x-hidden bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
       <Sidebar
         activePage={page}
         onNavigate={setPage}
@@ -96,7 +96,7 @@ export default function App() {
           resetting={resetting}
         />
 
-        <main className="flex-1 p-4 sm:p-6 max-w-7xl w-full mx-auto">
+        <main className="flex-1 min-w-0 p-4 sm:p-6 max-w-7xl w-full mx-auto">
           {page === 'dashboard' && (
             <DashboardPage onNavigate={setPage} refreshKey={refreshKey} />
           )}
